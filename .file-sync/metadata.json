@@ -1,0 +1,1020 @@
+{
+  "projectId": "9eacb8b7-ca12-486d-8cd9-cffdd478dd2a",
+  "projectName": "IMS",
+  "createdAt": "2026-11-26T18:06:39.657Z",
+  "lastScanAt": "2026-11-26T18:26:41.973Z",
+  "files": {
+    ".editorconfig": {
+      "hash": "d9a5756ca5adea55000be0ee4f5af68946e3554c986981b7f8e35e7acaad28fa",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 258,
+      "versionId": "e68144d",
+      "encryptedFile": "0947e2727d6bad8cd0ac4122f5314bb5b04e337393075bc4b5ef143b17fcbd5b.enc",
+      "trackedSince": "2026-11-26T18:06:39.680Z"
+    },
+    ".env": {
+      "hash": "d81aa10a7da2908a4b52398225575f1ab0aa2fa5c8b7fe1bd6b36c4569c28d07",
+      "lastModified": "2026-11-17T18:09:02.280Z",
+      "size": 1158,
+      "versionId": "635cbdf",
+      "encryptedFile": "e9cbb0224c4a3d23a6019ba557e0cd568c1ad5e1582ff1e335fb7d99b7a1055d.enc",
+      "trackedSince": "2026-11-26T18:06:39.686Z"
+    },
+    ".env.example": {
+      "hash": "a573f0803be7b17c3c0f7e573d0827143ab9a3baef5ba828b337663bc4c99a93",
+      "lastModified": "2025-05-27T08:03:20.000Z",
+      "size": 1070,
+      "versionId": "9c17f59",
+      "encryptedFile": "a3046da0d15a27e89f2afe639b25748a7ad4d9290af3e7b1b6c1a5533c8f0a8c.enc",
+      "trackedSince": "2026-11-26T18:06:39.693Z"
+    },
+    ".gitattributes": {
+      "hash": "a40eb27ee0b545ca5b5542daaf99fec51f84f23b3766a6353864ef2a115bc51c",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 186,
+      "versionId": "8aa8560",
+      "encryptedFile": "618cd5b83d62060ba3d027e314a21ceaf75d36067ff820db126642944145393e.enc",
+      "trackedSince": "2026-11-26T18:06:39.698Z"
+    },
+    ".gitignore": {
+      "hash": "2049db033d4f531564a125d6bb85fef678d924f998b75c895e9d3e5bb2e68cca",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 286,
+      "versionId": "d806c9c",
+      "encryptedFile": "bc37d034bad564583790a46f19d807abfe519c5671395fd494d8cce506c42947.enc",
+      "trackedSince": "2026-11-26T18:06:39.703Z"
+    },
+    ".htaccess": {
+      "hash": "e2256c42b65c5f34742d62927ebe107c6f0afc31d8e6ca404c81c69fece0eaa0",
+      "lastModified": "2026-02-11T07:35:51.146Z",
+      "size": 2220,
+      "versionId": "3ba1b9e",
+      "encryptedFile": "270939b4fba4be968ab78e23dc0207eb893744491980a25c99a27c809a82ddab.enc",
+      "trackedSince": "2026-11-26T18:06:39.711Z"
+    },
+    ".syncignore": {
+      "hash": "77d2485262271d076517ac61a122c02094520805bd6d702128e8c17122aa2bdb",
+      "lastModified": "2026-11-26T18:06:39.541Z",
+      "size": 379,
+      "versionId": "5ef6463",
+      "encryptedFile": "fadee8c3aec9013987c52ec1e7d1a9e93a8c7edd8e6b17ce0ad1c91fad2bd6a8.enc",
+      "trackedSince": "2026-11-26T18:06:39.716Z"
+    },
+    "app\\.htaccess": {
+      "hash": "5d8be30fc9325ce035492239f3dc858b20464768aff9062d600ba69a0cfec2b0",
+      "lastModified": "2026-02-12T08:13:12.000Z",
+      "size": 127,
+      "versionId": "4f1ba95",
+      "encryptedFile": "6d19be66990ba9392e7d43cf0164d32c075846320204f7661cb09ca0f6a75c18.enc",
+      "trackedSince": "2026-11-26T18:06:39.720Z"
+    },
+    "app\\Console\\Commands\\UpdateDatabasePrivilege.php": {
+      "hash": "fcfc6110d7c01ca89489c00571029b24d434932a0bb19cb2fd7e6a3450e6ee19",
+      "lastModified": "2026-11-21T15:45:09.082Z",
+      "size": 790,
+      "versionId": "3acbb6d",
+      "encryptedFile": "e018a3b8dfdb4073b26ee48c090225d04215834aef3fc7cd484468dd9d420b72.enc",
+      "trackedSince": "2026-11-26T18:06:39.731Z"
+    },
+    "app\\Helpers\\DbUtility.php": {
+      "hash": "7e2cd73e6657b765831f07d2d0c93e9dbaa4da4305d7ee77cb8205220d7c2975",
+      "lastModified": "2026-11-21T15:44:24.906Z",
+      "size": 33733,
+      "versionId": "a14355d",
+      "encryptedFile": "9d28bf50b4af4f712d76dc53b7bc5410ff2ad2c4657a70afbf0d30f416e679e9.enc",
+      "trackedSince": "2026-11-26T18:06:39.737Z"
+    },
+    "app\\Http\\.htaccess": {
+      "hash": "5d8be30fc9325ce035492239f3dc858b20464768aff9062d600ba69a0cfec2b0",
+      "lastModified": "2026-02-12T08:13:12.000Z",
+      "size": 127,
+      "versionId": "497bd98",
+      "encryptedFile": "071e9a41d31ec5d3dff27d5cc3d1fa4b67e52bcb3c300767925e476d364575a2.enc",
+      "trackedSince": "2026-11-26T18:06:39.743Z"
+    },
+    "app\\Http\\Controllers\\AdminController.php": {
+      "hash": "251f177cfa7c5e18c3289cd7c39e95990a6a34f9e080bf44ae9e41afb907930b",
+      "lastModified": "2025-05-28T13:27:16.000Z",
+      "size": 247,
+      "versionId": "30d7de5",
+      "encryptedFile": "49044ae36f2c4678b438512cc905c0a60c8dbfe37a13713d88af83385ea6cc80.enc",
+      "trackedSince": "2026-11-26T18:06:39.766Z"
+    },
+    "app\\Http\\Controllers\\AuthController.php": {
+      "hash": "e2fb587ef447d9648237d2ce915d8108f6b08cf1383ad5662326501764868bf2",
+      "lastModified": "2025-05-28T15:05:06.000Z",
+      "size": 1456,
+      "versionId": "31d6aa3",
+      "encryptedFile": "e5f1ccb15a749318d945321959e83f45fe5fad5af353a53982916c3a0e69e14b.enc",
+      "trackedSince": "2026-11-26T18:06:39.771Z"
+    },
+    "app\\Http\\Controllers\\ClientController.php": {
+      "hash": "4bbf34ebcc42bc37b1083f54abefc628fd0477622b0e86c161833099318a7e5a",
+      "lastModified": "2025-05-30T06:24:16.000Z",
+      "size": 3547,
+      "versionId": "1a12195",
+      "encryptedFile": "9c5281b1f2e22c9d8eca5898dc46c2bb582794f20dc4bc75a2af15fccff28727.enc",
+      "trackedSince": "2026-11-26T18:06:39.778Z"
+    },
+    "app\\Http\\Controllers\\Controller.php": {
+      "hash": "25d1c1ef8e6cc8a376553faacfba2b07d9dfaee9bdbb84f14f77517580e9deb1",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 77,
+      "versionId": "0465e51",
+      "encryptedFile": "c7248bf6ae85cb42cfe883fd68f3cc25f5db74fe3e915ebddfebb8da42b93903.enc",
+      "trackedSince": "2026-11-26T18:06:39.783Z"
+    },
+    "app\\Http\\Controllers\\DeviceModelController.php": {
+      "hash": "3aba11e38543edbdee8f41f787c9de55f02bef109b493139a597388066110c29",
+      "lastModified": "2026-11-17T18:39:42.530Z",
+      "size": 3973,
+      "versionId": "50483f8",
+      "encryptedFile": "12756a4e8eece0e7cabae286a4ef4939b71a1d578d33e898a8fe345e70e1ac73.enc",
+      "trackedSince": "2026-11-26T18:06:39.787Z"
+    },
+    "app\\Http\\Controllers\\DeviceTypeController.php": {
+      "hash": "2625240e1d0c28604eb520b019d95f9ad896043b8ec19825f8438dd2126e67d9",
+      "lastModified": "2025-05-30T12:27:56.000Z",
+      "size": 2521,
+      "versionId": "6e42946",
+      "encryptedFile": "4278a2069c9c7a41f74f2c16012cf7715b1a718360354e4d5f02c22664b88c83.enc",
+      "trackedSince": "2026-11-26T18:06:39.794Z"
+    },
+    "app\\Http\\Controllers\\PurchaseController.php": {
+      "hash": "c10e533d2ebde3ae848631c1d4f6cbc4d20985fad8020d0319d8e369fc4a3f2c",
+      "lastModified": "2025-06-06T08:17:38.000Z",
+      "size": 12276,
+      "versionId": "40a798c",
+      "encryptedFile": "8f70688a58afd9b4a22546c5848852844c181044c27bbc595d24a2abdf483189.enc",
+      "trackedSince": "2026-11-26T18:06:39.799Z"
+    },
+    "app\\Http\\Controllers\\SaleController.php": {
+      "hash": "b5ec50cf1102746717ab18673e0ffab7b3ffd431d9456b819769e3304bf73d85",
+      "lastModified": "2025-06-06T06:07:14.000Z",
+      "size": 11235,
+      "versionId": "bb44df6",
+      "encryptedFile": "e6fd890a8037eb5e5393458fb10162ae507260fd2c4f5db8337b5cb3d9dfb3e4.enc",
+      "trackedSince": "2026-11-26T18:06:39.804Z"
+    },
+    "app\\Http\\Controllers\\SearchController.php": {
+      "hash": "0d7e3a6abd48c1a16099090e130c9d2a010d0654770f0a9e8c996162ba993d32",
+      "lastModified": "2026-04-13T18:16:26.952Z",
+      "size": 800,
+      "versionId": "50cd5d8",
+      "encryptedFile": "a6363f6adb8397356b8ff118289e6e3a9063c8751b8292f2854cb8f197466eb6.enc",
+      "trackedSince": "2026-11-26T18:06:39.810Z"
+    },
+    "app\\Http\\Controllers\\VendorController.php": {
+      "hash": "bb4fcba08c0e8289018fe1cf47dea34d3d129bc68ffc22dc36ffd7cc8a4b8a05",
+      "lastModified": "2025-05-30T10:08:46.000Z",
+      "size": 3500,
+      "versionId": "3670c39",
+      "encryptedFile": "9a8856792bd74ad143f64718d0e8487ce8f76c445c4d465acbfd3888d797b037.enc",
+      "trackedSince": "2026-11-26T18:06:39.817Z"
+    },
+    "app\\Models\\.htaccess": {
+      "hash": "5d8be30fc9325ce035492239f3dc858b20464768aff9062d600ba69a0cfec2b0",
+      "lastModified": "2026-02-12T08:13:12.000Z",
+      "size": 127,
+      "versionId": "36fd26e",
+      "encryptedFile": "07fa43ee4abdbe3aea121cecb00492c5b8cdc084ce260bdcac69b1c28d33281e.enc",
+      "trackedSince": "2026-11-26T18:06:39.845Z"
+    },
+    "app\\Models\\Client.php": {
+      "hash": "b6efba23995b0196ace719d93cf96f241e01beb2ed605d3c1ad01973d196d0f6",
+      "lastModified": "2025-05-29T12:00:00.000Z",
+      "size": 187,
+      "versionId": "b1dfdf5",
+      "encryptedFile": "468bc9e800c042258bc160a7b5d0eefb0a1603b8946fbb1123bc85de28c3bc4d.enc",
+      "trackedSince": "2026-11-26T18:06:39.849Z"
+    },
+    "app\\Models\\DeviceModel.php": {
+      "hash": "bcb8f04c80331424bd565865330c682d812858a1df1bce584b000a44824246b0",
+      "lastModified": "2025-05-30T13:24:12.000Z",
+      "size": 264,
+      "versionId": "2dba582",
+      "encryptedFile": "578d9b17027a0243e9e3db5b2272513da3eecf4b6ce1a0cf6deb1f5d65677a82.enc",
+      "trackedSince": "2026-11-26T18:06:39.854Z"
+    },
+    "app\\Models\\DeviceType.php": {
+      "hash": "25ae99432295b6a083bf0ab679a6b878c54155d1d0ccf9cf8356a7147bf930ed",
+      "lastModified": "2025-05-30T12:47:36.000Z",
+      "size": 255,
+      "versionId": "680018c",
+      "encryptedFile": "dd0e1df446374fa3a984c50bbf85c694bc1f1bd8095c58643b00d2f071630287.enc",
+      "trackedSince": "2026-11-26T18:06:39.860Z"
+    },
+    "app\\Models\\Purchase.php": {
+      "hash": "f4c9508e1f3f801066367fe19cdb9405280fcfb1ab1449393c35c77ab31fa9a8",
+      "lastModified": "2025-06-03T06:15:38.000Z",
+      "size": 552,
+      "versionId": "86a1b15",
+      "encryptedFile": "09141fb140d78620fac4885ea1f12bf7d33f0455ff66edaad6d9f4775d46b6bc.enc",
+      "trackedSince": "2026-11-26T18:06:39.865Z"
+    },
+    "app\\Models\\Sale.php": {
+      "hash": "d04ab1c96b1b83c585486dbe3f1a9fc2783869e195ae2c9aab7c87f507268412",
+      "lastModified": "2025-06-05T09:25:24.000Z",
+      "size": 460,
+      "versionId": "47f2ae6",
+      "encryptedFile": "02cc828dce7e357af5ff257a383bbe40d81a8be50edfbb9986119ca78c21d781.enc",
+      "trackedSince": "2026-11-26T18:06:39.870Z"
+    },
+    "app\\Models\\SubPurchase.php": {
+      "hash": "51f76d25b31ca1c7310c87d14d8d8ec253b08fe25de7e061206acfed3a0fdaa2",
+      "lastModified": "2025-06-03T12:56:28.000Z",
+      "size": 641,
+      "versionId": "783ed48",
+      "encryptedFile": "af82585c158e6d435b09a934c56f9064e332c2afe03ffa59160b46445242234b.enc",
+      "trackedSince": "2026-11-26T18:06:39.876Z"
+    },
+    "app\\Models\\SubSale.php": {
+      "hash": "5e98142cd153a68318f04169aea230c15061dbe9bb7a6921a47608f9fed88716",
+      "lastModified": "2025-06-06T05:40:04.000Z",
+      "size": 758,
+      "versionId": "be5a602",
+      "encryptedFile": "0fb84c2a0b81fbdfb86ca65a48bcaf65051507db0d3d0864a2b4a490562b7753.enc",
+      "trackedSince": "2026-11-26T18:06:39.882Z"
+    },
+    "app\\Models\\User.php": {
+      "hash": "0ce6dcddf8cdada54d536b5905461760571ae61e80e682f7f1328b6c74fbcb63",
+      "lastModified": "2025-05-28T12:59:06.000Z",
+      "size": 1029,
+      "versionId": "0c6a907",
+      "encryptedFile": "d67f879e54e5a63dfe45252e6c9efd3bf4bed9c85cc6bfd844e63bb4f8878a33.enc",
+      "trackedSince": "2026-11-26T18:06:39.905Z"
+    },
+    "app\\Models\\Vendor.php": {
+      "hash": "536f162ac1dc6f618f5e6cd972f23ce53656636fef0daeedafb1cbb8cd015bb5",
+      "lastModified": "2025-05-30T07:00:02.000Z",
+      "size": 173,
+      "versionId": "da7702f",
+      "encryptedFile": "ad2d199523b1dc752083a4f8932f0b97e46272a3508539fe31ae2cebc5158387.enc",
+      "trackedSince": "2026-11-26T18:06:39.912Z"
+    },
+    "app\\Providers\\.htaccess": {
+      "hash": "5d8be30fc9325ce035492239f3dc858b20464768aff9062d600ba69a0cfec2b0",
+      "lastModified": "2026-02-12T08:13:12.000Z",
+      "size": 127,
+      "versionId": "a5ae3d4",
+      "encryptedFile": "c73cecf15ebf78f1c900b37bf69474f7d8eddcbb1acc17adf508c719ab4ff923.enc",
+      "trackedSince": "2026-11-26T18:06:39.916Z"
+    },
+    "app\\Providers\\AppServiceProvider.php": {
+      "hash": "caf306ef6a25a547bbb7edd5508a39b51c365083eb6dd58378cf2242018e94c7",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 361,
+      "versionId": "46c1ec5",
+      "encryptedFile": "97f75b5969b0a3dd2ca0a88d541a68cdca38a72a31fe02c2ba8681e90aba4111.enc",
+      "trackedSince": "2026-11-26T18:06:39.920Z"
+    },
+    "artisan": {
+      "hash": "f91a517c0c5d3a904c3f390933964a5e08ec1fc68146882730daac4aca4ffcec",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 425,
+      "versionId": "20d2927",
+      "encryptedFile": "0b74ed7ff22b86fd0838fd29a78940a8d54377951e968867948a57b3e53646fc.enc",
+      "trackedSince": "2026-11-26T18:06:39.928Z"
+    },
+    "bootstrap\\.htaccess": {
+      "hash": "5d8be30fc9325ce035492239f3dc858b20464768aff9062d600ba69a0cfec2b0",
+      "lastModified": "2026-02-12T08:13:12.000Z",
+      "size": 127,
+      "versionId": "72b9ccc",
+      "encryptedFile": "e2f6d631ac6e8d124478bc2995a6a19765713fe1b100e54d909175d5e6a8c165.enc",
+      "trackedSince": "2026-11-26T18:06:39.932Z"
+    },
+    "bootstrap\\app.php": {
+      "hash": "bba9ff06394e0df3dc993a33d0dacc60fcbfc169266abf6a4b230aa33892571a",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 513,
+      "versionId": "98dfbef",
+      "encryptedFile": "839f1406b3556cf8b78a45c542b1c88caa80a71520342b0d2239d6d370ce822f.enc",
+      "trackedSince": "2026-11-26T18:06:39.937Z"
+    },
+    "bootstrap\\cache\\.gitignore": {
+      "hash": "240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 14,
+      "versionId": "c035d54",
+      "encryptedFile": "e4c80df09883d2369be0df2de8866e450911cad4f5827f94f0d0d87d81e77706.enc",
+      "trackedSince": "2026-11-26T18:06:39.943Z"
+    },
+    "bootstrap\\providers.php": {
+      "hash": "d4fe410b4f1ecf78129d1e8ba92aed1885d848b3f0ba5db9185d911b3df479bc",
+      "lastModified": "2025-05-28T10:19:26.000Z",
+      "size": 111,
+      "versionId": "089c2ab",
+      "encryptedFile": "24c6d21ddb3227424670ff99860dc35000bd29b9ba5e137ee3ba0fb32195e792.enc",
+      "trackedSince": "2026-11-26T18:06:39.951Z"
+    },
+    "composer.json": {
+      "hash": "05f0f2a45a7d5a1a9682a8cf26bae753805d759ad226e04fc9fa131122a97ada",
+      "lastModified": "2025-05-28T10:29:34.000Z",
+      "size": 2429,
+      "versionId": "3a17883",
+      "encryptedFile": "d2ab9925cad7eac58e0ff4cc0d251a937ecf49e4b6bf57f8b95aab76648a9d34.enc",
+      "trackedSince": "2026-11-26T18:06:39.956Z"
+    },
+    "composer.lock": {
+      "hash": "fa401102e3b983084c364215dc2ae4fb80b47416fd2e1fc485386ad86a72a79c",
+      "lastModified": "2025-05-28T10:29:14.000Z",
+      "size": 305742,
+      "versionId": "64aa7ca",
+      "encryptedFile": "f37acfaa6b11f575a9a6f41a75fa73a61d0f8ebc2c9b8cddc215d8aca10e44f5.enc",
+      "trackedSince": "2026-11-26T18:06:39.966Z"
+    },
+    "config\\.htaccess": {
+      "hash": "5d8be30fc9325ce035492239f3dc858b20464768aff9062d600ba69a0cfec2b0",
+      "lastModified": "2026-02-12T08:13:12.000Z",
+      "size": 127,
+      "versionId": "7fc10a0",
+      "encryptedFile": "360b57cc0dbfd3052f3de401b46b485ca1cb558a8a066b19216700c7deba2b16.enc",
+      "trackedSince": "2026-11-26T18:06:39.971Z"
+    },
+    "config\\app.php": {
+      "hash": "1b8a726957aaa0d5060633c150677660cda14fa5720394aafb591a7304744e42",
+      "lastModified": "2025-06-06T11:17:22.000Z",
+      "size": 4337,
+      "versionId": "0b80d81",
+      "encryptedFile": "5131453ad122e0e5e3ce71e1841237b6c2f8ee2cc186b7f12a31ba2c0c5b0cc7.enc",
+      "trackedSince": "2026-11-26T18:06:39.978Z"
+    },
+    "config\\auth.php": {
+      "hash": "d5bd78db15ec31df30248bb56dff53d385d7826d9ab0cfb2846dc6ce06d531c0",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 4029,
+      "versionId": "edb2192",
+      "encryptedFile": "842d98c7bdbd8ffe2d3694e43c880cc8850961e0150c863f34f49a2be2914a2e.enc",
+      "trackedSince": "2026-11-26T18:06:39.983Z"
+    },
+    "config\\cache.php": {
+      "hash": "dc3a64749bc19946ba6a054be0b67ae8c450c9401799cb176ac0a0b8d4756664",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 3476,
+      "versionId": "37d7fc7",
+      "encryptedFile": "ac3d8795e45f979a4b3c478a8e1afe232ac6b018a6235cda217156313f3b66c2.enc",
+      "trackedSince": "2026-11-26T18:06:39.988Z"
+    },
+    "config\\captcha.php": {
+      "hash": "5ffb0aaa7a80bdee7c20056cb1fa4236c3940825f542cb0cd3516fcf7695f7e9",
+      "lastModified": "2025-05-28T12:45:06.000Z",
+      "size": 1190,
+      "versionId": "38d1620",
+      "encryptedFile": "2da343fe911175642f555a83fdf325601d3a63f27f713af9dee8ad9a8d2c7a03.enc",
+      "trackedSince": "2026-11-26T18:06:39.994Z"
+    },
+    "config\\database.php": {
+      "hash": "4c831a869f4335805c6ca67c3f583e71329622ee8f70dbdc70c57a523a6b6021",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 6258,
+      "versionId": "53e9415",
+      "encryptedFile": "d078f74ae5b743827e5f48e8d857d78a88c62dc429b98000e4208997bdaaa25b.enc",
+      "trackedSince": "2026-11-26T18:06:39.999Z"
+    },
+    "config\\filesystems.php": {
+      "hash": "46b977d9555ed617aa0d42055a0c76a34c9d16c63ee634ff6683bc95712c9317",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 2500,
+      "versionId": "989d62d",
+      "encryptedFile": "77e53ce7909396124b27e6bb4d07f8bf8cd73c711904c48c8bfc77dc7faad1b5.enc",
+      "trackedSince": "2026-11-26T18:06:40.004Z"
+    },
+    "config\\logging.php": {
+      "hash": "dfcab580b07e112860a5cdd87af09b1f7f231914d282514d18c34d744d5f300c",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 4318,
+      "versionId": "c1bd1f4",
+      "encryptedFile": "e4b0edfe10712a36d896d7fed5d04c1bb001635a9b18483e591135568e0d665d.enc",
+      "trackedSince": "2026-11-26T18:06:40.012Z"
+    },
+    "config\\mail.php": {
+      "hash": "ad8690ee9a379fd40630ee2583ae633a8c7adae68e4af518fb6d504d5ac29242",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 3605,
+      "versionId": "c1fa968",
+      "encryptedFile": "343614976fa5382eab72e69ebdb0c170c637d462312ad2d3787a519b8125b6ea.enc",
+      "trackedSince": "2026-11-26T18:06:40.017Z"
+    },
+    "config\\queue.php": {
+      "hash": "a185a3e86b65db26938204f4f50cf0c0ca99974e9926b9cdcef6b7743feea482",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 3824,
+      "versionId": "41f63f0",
+      "encryptedFile": "e301554398cbcebf15adb7da5bdefeac3123a5a563bef21eb1ab746990b20869.enc",
+      "trackedSince": "2026-11-26T18:06:40.022Z"
+    },
+    "config\\services.php": {
+      "hash": "2226be3fa0e560fc8cd628f3e8f50fcd78639a24375f5e931d0c656eaf1d4ce8",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 1035,
+      "versionId": "0811cf5",
+      "encryptedFile": "7847f22aec156140613dd926ae01f032958997b6cbbe607ab4836cfb867c67f0.enc",
+      "trackedSince": "2026-11-26T18:06:40.029Z"
+    },
+    "config\\session.php": {
+      "hash": "074b4e9a6c496a7783a0d9320f99a1639ace7b6fbc8f09b3261c49da4c7411a8",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 7851,
+      "versionId": "95e04e2",
+      "encryptedFile": "454eac5206c9af9c3255fcda53107467b2a3be2c5dd71402d35ba62934841032.enc",
+      "trackedSince": "2026-11-26T18:06:40.034Z"
+    },
+    "database\\.gitignore": {
+      "hash": "e758642d95e83e907e010b6e46b07b3f953c7cef11fe5ebefc2a77b9d7b4d5f7",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 10,
+      "versionId": "6f260e4",
+      "encryptedFile": "623492d26f02b8e6716168beb18f457e8f899a3201bb082d678d6f532adcf492.enc",
+      "trackedSince": "2026-11-26T18:06:40.039Z"
+    },
+    "database\\.htaccess": {
+      "hash": "5d8be30fc9325ce035492239f3dc858b20464768aff9062d600ba69a0cfec2b0",
+      "lastModified": "2026-02-12T08:13:12.000Z",
+      "size": 127,
+      "versionId": "874e9c3",
+      "encryptedFile": "ec3ffd8745594e0c854ef7f98c886a24f94cd12ead804e4ec365be491e29b0f0.enc",
+      "trackedSince": "2026-11-26T18:06:40.045Z"
+    },
+    "database\\factories\\.htaccess": {
+      "hash": "5d8be30fc9325ce035492239f3dc858b20464768aff9062d600ba69a0cfec2b0",
+      "lastModified": "2026-02-12T08:13:12.000Z",
+      "size": 127,
+      "versionId": "21f7e1d",
+      "encryptedFile": "9b12bcd541721763c2997ffc16b2d88eb708c3d10da1d8f30f83a1abe718bdd4.enc",
+      "trackedSince": "2026-11-26T18:06:40.050Z"
+    },
+    "database\\factories\\UserFactory.php": {
+      "hash": "05c4cfa8e4dc7ebe659c66717b30ea6970f62d732a1bbce32b55650cccc6aa8d",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 1075,
+      "versionId": "0a7f488",
+      "encryptedFile": "c676397166fce36dcbb92f96d8396849a390f03bc58e824aa188a836f76a9111.enc",
+      "trackedSince": "2026-11-26T18:06:40.055Z"
+    },
+    "database\\migrations\\.htaccess": {
+      "hash": "5d8be30fc9325ce035492239f3dc858b20464768aff9062d600ba69a0cfec2b0",
+      "lastModified": "2026-02-12T08:13:12.000Z",
+      "size": 127,
+      "versionId": "d42f91a",
+      "encryptedFile": "b583128ea1a4eb8c95b4cfc7925521c0dec3725f955cba185780ec6357f5cf24.enc",
+      "trackedSince": "2026-11-26T18:06:40.060Z"
+    },
+    "database\\migrations\\0001_01_01_000000_create_users_table.php": {
+      "hash": "eb1f678e2554472ec114e3b46636f871c3d2edef0e0a875cac80ccde7d84d019",
+      "lastModified": "2025-05-28T12:50:18.000Z",
+      "size": 1523,
+      "versionId": "4da0bf6",
+      "encryptedFile": "a62e38294f17a5401ac1661c6a153ee8af7043caf98772c64f6847efafbb7936.enc",
+      "trackedSince": "2026-11-26T18:06:40.066Z"
+    },
+    "database\\migrations\\0001_01_01_000001_create_cache_table.php": {
+      "hash": "20f769d3c11748c1cc42c41cd3789b0b9b2cd0db44ee22d378addac3ff8aed4f",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 849,
+      "versionId": "d3e3178",
+      "encryptedFile": "f3f0a3d578532625275a9baedaf33f9f7f9f1c9613c8250fecc61a8996a76385.enc",
+      "trackedSince": "2026-11-26T18:06:40.070Z"
+    },
+    "database\\migrations\\0001_01_01_000002_create_jobs_table.php": {
+      "hash": "7c9c712adf4091c87bf2612f4d0dccdfa1df4501553e4ac068b83d7bd5462fa5",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 1812,
+      "versionId": "d05af34",
+      "encryptedFile": "b66c7e5a6a6dfa39adb327f887818e74d29ab2ee546ed0c28c0bf251c8ec7a17.enc",
+      "trackedSince": "2026-11-26T18:06:40.077Z"
+    },
+    "database\\migrations\\2025_05_29_155420_create_clients_table.php": {
+      "hash": "2c0eb77521799b885fcbd73f77fd6af9ebd54c4f62f31f8434a021ff55d619de",
+      "lastModified": "2025-05-29T10:27:34.000Z",
+      "size": 728,
+      "versionId": "f350293",
+      "encryptedFile": "c7130118b4dec6413620938576fec55131708bcfca69a7380af400892eafe02f.enc",
+      "trackedSince": "2026-11-26T18:06:40.082Z"
+    },
+    "database\\migrations\\2025_05_29_155510_create_vendors_table.php": {
+      "hash": "06107082b2ca4b05a543cd6da736be2bce1630f3e451c1671bc9d7d32077ec8c",
+      "lastModified": "2025-05-29T10:28:12.000Z",
+      "size": 728,
+      "versionId": "d952d05",
+      "encryptedFile": "88aafe18d2a5907d6f579457d67bbe6fffbc0f37773292c75bb7c8ec62c1aba6.enc",
+      "trackedSince": "2026-11-26T18:06:40.086Z"
+    },
+    "database\\migrations\\2025_05_29_155540_create_device_types_table.php": {
+      "hash": "006d68b84dcc2c3480f75bd7e54dfd0fe05f29240e0ae911eade23df4e23804b",
+      "lastModified": "2025-05-29T10:28:54.000Z",
+      "size": 641,
+      "versionId": "430cc11",
+      "encryptedFile": "e701025c03ddade6322028229edb52b156182cccaf5d43d5ac649af9f2a783c8.enc",
+      "trackedSince": "2026-11-26T18:06:40.093Z"
+    },
+    "database\\migrations\\2025_05_29_155602_create_device_models_table.php": {
+      "hash": "7b120e95e9c502daf9b6fe9c10aca92c3fd04d07200899be17e3640d3ffcd95b",
+      "lastModified": "2025-05-29T10:30:38.000Z",
+      "size": 760,
+      "versionId": "60a864e",
+      "encryptedFile": "a320be4050e3aebddb635363a273b03f353eceaf0f5dc2ca56f474d69ade48ca.enc",
+      "trackedSince": "2026-11-26T18:06:40.099Z"
+    },
+    "database\\migrations\\2025_05_31_110806_create_purchases_table.php": {
+      "hash": "02767d5fb18536a3980dd4ed4ff3ce980b0c2f8df9451777d33f097408a99c9d",
+      "lastModified": "2025-05-31T07:29:56.000Z",
+      "size": 2094,
+      "versionId": "f4ee615",
+      "encryptedFile": "8c1773e34058672099dac2fc2c7799e5e0830d6092d9ff532e77baed313a59aa.enc",
+      "trackedSince": "2026-11-26T18:06:40.104Z"
+    },
+    "database\\migrations\\2025_05_31_110816_create_sales_table.php": {
+      "hash": "18cd6cd6f06fe4e967bbdc101750d8879791c2604ec519332492bb37952db2c7",
+      "lastModified": "2025-05-31T07:32:42.000Z",
+      "size": 2040,
+      "versionId": "3b2356e",
+      "encryptedFile": "9216651a432fa67ed008813139ba69adc6c7bfaa0e6505100b473a7ba7de674e.enc",
+      "trackedSince": "2026-11-26T18:06:40.111Z"
+    },
+    "database\\seeders\\.htaccess": {
+      "hash": "5d8be30fc9325ce035492239f3dc858b20464768aff9062d600ba69a0cfec2b0",
+      "lastModified": "2026-02-12T08:13:12.000Z",
+      "size": 127,
+      "versionId": "a429b69",
+      "encryptedFile": "791ea501c24ee4c01492daceadf0b9f12cff2d0a01b34835d1d681e83d5c25b7.enc",
+      "trackedSince": "2026-11-26T18:06:40.116Z"
+    },
+    "database\\seeders\\DatabaseSeeder.php": {
+      "hash": "f7248f182a31c587fc603d304d81de5ea64ad972a4d2592a6f506eaef108abfc",
+      "lastModified": "2025-05-28T13:02:54.000Z",
+      "size": 533,
+      "versionId": "2e62ae2",
+      "encryptedFile": "1e5bb4da430b6be14b2d274889e2ccaceaddb743212db2de63a65e3fcf88c870.enc",
+      "trackedSince": "2026-11-26T18:06:40.121Z"
+    },
+    "database\\seeders\\UserSeeder.php": {
+      "hash": "74b9a81c59307fa7923af4318402bafe25c2757ab846e0efe34e99c4e85e60d7",
+      "lastModified": "2025-05-28T13:07:48.000Z",
+      "size": 698,
+      "versionId": "835b38e",
+      "encryptedFile": "191190d037923c34214ba1805a929d2bc8b6e08d4cfa2d40bcc773129420cd6c.enc",
+      "trackedSince": "2026-11-26T18:06:40.128Z"
+    },
+    "index.php": {
+      "hash": "bf00c4babb6672065172e9b3f091a1fdb82ce3849d7f5a94e319f53deb3a5be3",
+      "lastModified": "2026-04-11T18:27:01.754Z",
+      "size": 459,
+      "versionId": "96b8397",
+      "encryptedFile": "7413d6453f901e939bbd840c8f0d1c7b20c2ca0e7f71741e4e07c6cf036f16c0.enc",
+      "trackedSince": "2026-11-26T18:06:40.132Z"
+    },
+    "package.json": {
+      "hash": "0047abcfbe05f9bf0db896bc9c6e8280fcea9eb6df4e6f88b54decbe26f55edf",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 354,
+      "versionId": "0211e92",
+      "encryptedFile": "7ae45ad102eab3b6d7e7896acd08c427a9b25b346470d7bc6507b6481575d519.enc",
+      "trackedSince": "2026-11-26T18:06:40.136Z"
+    },
+    "phpunit.xml": {
+      "hash": "bbc808f5e83ec45da2c9e2493b73282149bef023dd3ed91e762a49f18f951e0f",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 1173,
+      "versionId": "595076a",
+      "encryptedFile": "ae310e922c85656813bd29d9f3c9a1b87c8aaa83d924813a5b91c67b7abb3cb9.enc",
+      "trackedSince": "2026-11-26T18:06:40.143Z"
+    },
+    "README.md": {
+      "hash": "e5f7149971c8616e0d8096ae1304d42772098c4fdb1022d722daef763608f25e",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 3929,
+      "versionId": "f5c61f5",
+      "encryptedFile": "b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5.enc",
+      "trackedSince": "2026-11-26T18:06:40.149Z"
+    },
+    "resources\\.htaccess": {
+      "hash": "5d8be30fc9325ce035492239f3dc858b20464768aff9062d600ba69a0cfec2b0",
+      "lastModified": "2026-02-12T08:13:12.000Z",
+      "size": 127,
+      "versionId": "8011250",
+      "encryptedFile": "08fc3dc468a24b6b43ea7ecefa8e774b9b91da0264a217445bbdd9d6e9ce04e4.enc",
+      "trackedSince": "2026-11-26T18:06:40.152Z"
+    },
+    "resources\\css\\.htaccess": {
+      "hash": "5d8be30fc9325ce035492239f3dc858b20464768aff9062d600ba69a0cfec2b0",
+      "lastModified": "2026-02-12T08:13:12.000Z",
+      "size": 127,
+      "versionId": "8741c67",
+      "encryptedFile": "635f477ca83d3cb612d2ddee4337d8c4308f86b99583893b660b7a5d4ef0ba6c.enc",
+      "trackedSince": "2026-11-26T18:06:40.158Z"
+    },
+    "resources\\css\\app.css": {
+      "hash": "9f49ed837fdc773b89a294d1e86dc68828ef2f774d7e797ba5f89c2a08c84760",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 390,
+      "versionId": "4c513d5",
+      "encryptedFile": "abd211fe25d831105fa379ff76506fbb4d43a6c4bc7610ac20ad7e1c98b0fd24.enc",
+      "trackedSince": "2026-11-26T18:06:40.164Z"
+    },
+    "resources\\js\\.htaccess": {
+      "hash": "5d8be30fc9325ce035492239f3dc858b20464768aff9062d600ba69a0cfec2b0",
+      "lastModified": "2026-02-12T08:13:12.000Z",
+      "size": 127,
+      "versionId": "817d011",
+      "encryptedFile": "8200161aa491cc16d96b6760fa288066662aa27ae348402ad5ac59409fdb0c66.enc",
+      "trackedSince": "2026-11-26T18:06:40.168Z"
+    },
+    "resources\\js\\app.js": {
+      "hash": "cf6dab196c721f6911ff99cc4f910897f978599a2d289971a316a5fc33091f94",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 22,
+      "versionId": "b47280b",
+      "encryptedFile": "44d1ccab904a293c969fca3dd2a61cdb1d6588e658ecbd94c0d6287f3722dc08.enc",
+      "trackedSince": "2026-11-26T18:06:40.173Z"
+    },
+    "resources\\js\\bootstrap.js": {
+      "hash": "6fd9fc82e68fa915a882f4e227b9faacbe7bfd66cb953c628840e83bda6b72f4",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 127,
+      "versionId": "5ae33b2",
+      "encryptedFile": "910f8b5fcd56bb8937f4a0b302acaf74f2513bd15902b2d9576a52322424d7dd.enc",
+      "trackedSince": "2026-11-26T18:06:40.179Z"
+    },
+    "resources\\views\\.htaccess": {
+      "hash": "5d8be30fc9325ce035492239f3dc858b20464768aff9062d600ba69a0cfec2b0",
+      "lastModified": "2026-02-12T08:13:12.000Z",
+      "size": 127,
+      "versionId": "0936d1a",
+      "encryptedFile": "34bd3a7535f649cdcb5887f6d30a9d9576340e78c340af339ba434767b22d27f.enc",
+      "trackedSince": "2026-11-26T18:06:40.183Z"
+    },
+    "resources\\views\\auth\\login.blade.php": {
+      "hash": "3ce3a5d3bc7cf0ad73c56fe79729c0a3901316f81ce4597e7de0e344a7fad14b",
+      "lastModified": "2026-11-26T18:16:09.065Z",
+      "size": 8977,
+      "versionId": "da72fce",
+      "encryptedFile": "faf0b1eff25c88d6539eb15d98a7931191db9a788329a2d6274791ff16364314.enc",
+      "trackedSince": "2026-11-26T18:06:40.188Z",
+      "stagedAt": "2026-11-26T18:26:41.967Z",
+      "deployedAt": "2026-11-26T18:26:43.196Z"
+    },
+    "resources\\views\\dashboard\\index.blade.php": {
+      "hash": "bc0d5cd54f4567db3d4fb4e933a7a15f67bfaf30a3d312434847b42917a5e48f",
+      "lastModified": "2026-04-11T18:07:50.710Z",
+      "size": 513,
+      "versionId": "7de43f8",
+      "encryptedFile": "a25ea2cb978471553bf1271d2604b5af348358a8c5c272a8bd92390e11879359.enc",
+      "trackedSince": "2026-11-26T18:06:40.195Z"
+    },
+    "resources\\views\\elements\\footer.blade.php": {
+      "hash": "208d24847a0bdd01aec2058c796618ecb15adbfb7920cf824a8b26a776f02f29",
+      "lastModified": "2026-11-26T18:26:21.617Z",
+      "size": 19866,
+      "versionId": "8c70cc4",
+      "encryptedFile": "8618e8401aff68b59d60b77ef883432297891cdfe456a58af50afec012b0309a.enc",
+      "trackedSince": "2026-11-26T18:06:40.200Z",
+      "stagedAt": "2026-11-26T18:26:41.970Z",
+      "deployedAt": "2026-11-26T18:26:43.196Z"
+    },
+    "resources\\views\\elements\\header.blade.php": {
+      "hash": "743056f3173926331cd5ff30109a45cc0f33d411cc635c4f940089d893765993",
+      "lastModified": "2025-05-29T13:32:18.000Z",
+      "size": 5937,
+      "versionId": "fd2f798",
+      "encryptedFile": "9a1eb23175557bf0933fd55ef23eb93302fb15dcf9e0317e51ff3829cef10fc4.enc",
+      "trackedSince": "2026-11-26T18:06:40.205Z"
+    },
+    "resources\\views\\elements\\sidebar.blade.php": {
+      "hash": "4d564c0f06289e502e610b9e8dc6ef353874b59913cc4e60e0b3e25f5a265705",
+      "lastModified": "2026-11-26T18:09:26.116Z",
+      "size": 1809,
+      "versionId": "aab20f6",
+      "encryptedFile": "28dfadb3d6c83e500f99da08c04f3a395fd1d72871d77357044baaa4277e129d.enc",
+      "trackedSince": "2026-11-26T18:06:40.212Z",
+      "stagedAt": "2026-11-26T18:09:30.561Z",
+      "deployedAt": "2026-11-26T18:09:30.906Z"
+    },
+    "resources\\views\\layouts\\app.blade.php": {
+      "hash": "e354eb92b23b526153497c74d2ac38c6a25323ae6b7eb56efb3f1824262e44ae",
+      "lastModified": "2026-11-26T18:24:25.375Z",
+      "size": 4540,
+      "versionId": "3d2e220",
+      "encryptedFile": "f5adcb9739caf6860913ad68cc3dbe124b3a2ad570eb99dfbb78345c748f7abc.enc",
+      "trackedSince": "2026-11-26T18:06:40.217Z",
+      "stagedAt": "2026-11-26T18:26:41.973Z",
+      "deployedAt": "2026-11-26T18:26:43.196Z"
+    },
+    "resources\\views\\master\\client_add.blade.php": {
+      "hash": "152192aba77b1aa3b0defe22499c98e87dcf6cbba59d8c48a6473d2e30267793",
+      "lastModified": "2025-05-30T10:32:14.000Z",
+      "size": 5629,
+      "versionId": "f4f6ab7",
+      "encryptedFile": "96ca274e3c208fdfb5ea1b61199892d93ffc3804518f2b88ea5410c79fc2c15f.enc",
+      "trackedSince": "2026-11-26T18:06:40.224Z"
+    },
+    "resources\\views\\master\\client_edit.blade.php": {
+      "hash": "c07e4f17c3580f99fe5fed413e7f5f92985c22561ba88c98d6087b42afd2ea84",
+      "lastModified": "2025-05-30T10:36:40.000Z",
+      "size": 5837,
+      "versionId": "d1bd262",
+      "encryptedFile": "7404d701e7fdb81f63768965715f7ce83bda6bed2e6b082d4dad11329a82441e.enc",
+      "trackedSince": "2026-11-26T18:06:40.230Z"
+    },
+    "resources\\views\\master\\client_list.blade.php": {
+      "hash": "2a0e2700729e3e5ff4b56c42d61a76b4c028ed7d174f9de1a45309eb5107f5b9",
+      "lastModified": "2026-04-13T18:16:26.955Z",
+      "size": 7126,
+      "versionId": "f4a6012",
+      "encryptedFile": "12e372fa1a2aa2d4511792dd2e230d204973a281df2fd0a3e92d33fff615b5a3.enc",
+      "trackedSince": "2026-11-26T18:06:40.234Z"
+    },
+    "resources\\views\\master\\device_model_add.blade.php": {
+      "hash": "7f6596c75e010c6a0b4e7b1a5369cc6d00bbb55d12be2effd0f34e949074cf6a",
+      "lastModified": "2026-11-17T18:41:05.276Z",
+      "size": 5310,
+      "versionId": "7ec1d08",
+      "encryptedFile": "f5d2276a73d91bfad5907cedce69661faba4802e7ae4c0470ea96f7bfbabd43b.enc",
+      "trackedSince": "2026-11-26T18:06:40.239Z"
+    },
+    "resources\\views\\master\\device_model_edit.blade.php": {
+      "hash": "6d20c2ceeac23f597738fe4c7de2323197ac3c179ecae20bd7344fea60b273a7",
+      "lastModified": "2026-11-17T18:42:55.291Z",
+      "size": 5682,
+      "versionId": "b70690e",
+      "encryptedFile": "6a5d9a478c93e5b927d982cec4b78c6294a48200df188e917e1795a231d0e3d1.enc",
+      "trackedSince": "2026-11-26T18:06:40.246Z"
+    },
+    "resources\\views\\master\\device_model_list.blade.php": {
+      "hash": "0cf279d31546329cb194a5e04cc70715cb830e423b51de5d8698112117449f81",
+      "lastModified": "2026-11-17T18:44:17.004Z",
+      "size": 3970,
+      "versionId": "9527abd",
+      "encryptedFile": "6a03605aeed20d43e473af4030109ee130ed564331c44d8e173c530d7c0a81a3.enc",
+      "trackedSince": "2026-11-26T18:06:40.250Z"
+    },
+    "resources\\views\\master\\device_type_add.blade.php": {
+      "hash": "5e2fc8b209c9098cfb611ad1de93cad5a9cb86c8bd92ec7620edba9138aa30a9",
+      "lastModified": "2026-11-17T18:31:06.837Z",
+      "size": 4812,
+      "versionId": "c062007",
+      "encryptedFile": "32c477179a00bc7346d6ec58c8e795846551f0dedfb840eda20cd1847dd02cc4.enc",
+      "trackedSince": "2026-11-26T18:06:40.255Z"
+    },
+    "resources\\views\\master\\device_type_edit.blade.php": {
+      "hash": "9f2f601e8ea77ac0d16562439bbe865a7249d0026217273aef20ed3def95c4ea",
+      "lastModified": "2026-11-17T18:33:14.569Z",
+      "size": 4937,
+      "versionId": "9553d00",
+      "encryptedFile": "8a93b4b9537d2461366d4bd982d9832504eadef94781e85c2fec73cbe67ad13f.enc",
+      "trackedSince": "2026-11-26T18:06:40.263Z"
+    },
+    "resources\\views\\master\\device_type_list.blade.php": {
+      "hash": "39914dd350fbcb5eb42b7880f3e49c3b87d50d58a2c0d2ddc600270aed696523",
+      "lastModified": "2026-11-17T18:34:00.960Z",
+      "size": 3243,
+      "versionId": "a7896aa",
+      "encryptedFile": "78053258d9c1ad22d978f6285a374e5d2b2cb4c22244bd174a88e6003eddca46.enc",
+      "trackedSince": "2026-11-26T18:06:40.267Z"
+    },
+    "resources\\views\\master\\purchase_add.blade.php": {
+      "hash": "a3cd2b961b5bfb483b71f3a1a7b7ad4d6e3b4df6ebd3e11f72b74b4f0f2552f6",
+      "lastModified": "2026-11-26T18:08:56.286Z",
+      "size": 23734,
+      "versionId": "8776d38",
+      "encryptedFile": "2326e6dbdf6a449adb80d46662d0fd2356fb1fe6e76d08d670defc14ed11e434.enc",
+      "trackedSince": "2026-11-26T18:06:40.272Z",
+      "stagedAt": "2026-11-26T18:09:10.326Z",
+      "deployedAt": "2026-11-26T18:09:10.861Z"
+    },
+    "resources\\views\\master\\purchase_edit.blade.php": {
+      "hash": "7576b35fcf63a302862550139718a3aa2d5ec11dff2d4885772c107597b22771",
+      "lastModified": "2026-11-26T18:09:06.347Z",
+      "size": 27613,
+      "versionId": "d3cabff",
+      "encryptedFile": "0706cd616b62cbf63e4ae800b7ad7ffe15ce19bf2d2edd3833ef68362d28e8a9.enc",
+      "trackedSince": "2026-11-26T18:06:40.279Z",
+      "stagedAt": "2026-11-26T18:09:14.656Z",
+      "deployedAt": "2026-11-26T18:09:15.266Z"
+    },
+    "resources\\views\\master\\purchase_list.blade.php": {
+      "hash": "4fedd34a9b882fab803b4a95cdbe8a2639440b8fecb9c7322ccafa303543a649",
+      "lastModified": "2025-06-05T09:07:42.000Z",
+      "size": 6925,
+      "versionId": "9484461",
+      "encryptedFile": "bc6777be81d157f51de34046b02194a17809fd87a8e5aae4a3488b3b1530a539.enc",
+      "trackedSince": "2026-11-26T18:06:40.283Z"
+    },
+    "resources\\views\\master\\vendor_add.blade.php": {
+      "hash": "8513bc5a3079d7086e6ea81aacbbc5f3e9cf2a6b3d1e227c768bae471a2f27ac",
+      "lastModified": "2025-05-30T10:29:30.000Z",
+      "size": 5803,
+      "versionId": "438464a",
+      "encryptedFile": "f81ce6e65ecdfb0a4b3e82310263925d7fb3a336b841af5c551ecffc74f579b5.enc",
+      "trackedSince": "2026-11-26T18:06:40.287Z"
+    },
+    "resources\\views\\master\\vendor_edit.blade.php": {
+      "hash": "4563f562a05144ec1af44e4c7908292654fe8884886c27196913323a33a8c56a",
+      "lastModified": "2025-05-30T10:30:12.000Z",
+      "size": 5844,
+      "versionId": "20dabfa",
+      "encryptedFile": "377422411570441fb92102e0b24cf710a777dd6b99d53a8118dca661e1c5fe20.enc",
+      "trackedSince": "2026-11-26T18:06:40.295Z"
+    },
+    "resources\\views\\master\\vendor_list.blade.php": {
+      "hash": "9fa320e289d3843b247353a6ac6ef566c919ccfcab5847fe7a035478fdd59d44",
+      "lastModified": "2025-06-03T07:58:58.000Z",
+      "size": 3971,
+      "versionId": "8bd7d4a",
+      "encryptedFile": "5b9c621cb7ac99276451344892885ed8fc57bf2036d3962b528aa98a41a07af8.enc",
+      "trackedSince": "2026-11-26T18:06:40.299Z"
+    },
+    "resources\\views\\sales\\create.blade.php": {
+      "hash": "73837cc87166b9291902bb0dda1127bc2b29414748c746dd75f78c9efde5bac0",
+      "lastModified": "2025-06-06T08:04:10.000Z",
+      "size": 23393,
+      "versionId": "9819795",
+      "encryptedFile": "b6be15d0ecbaec16417e40227a51d3f445f51bb33c867b348619ea3b0a667b65.enc",
+      "trackedSince": "2026-11-26T18:06:40.304Z"
+    },
+    "resources\\views\\sales\\edit.blade.php": {
+      "hash": "5e7f8718082ba58e31b435be1056074386ad5c6c7a6da6b75d5a288f54c87803",
+      "lastModified": "2025-06-06T07:59:38.000Z",
+      "size": 27583,
+      "versionId": "82c8234",
+      "encryptedFile": "b3ad678f5728e8d3d0eec14ae7fda05a448918c4fde10ec471b9e39db7313654.enc",
+      "trackedSince": "2026-11-26T18:06:40.312Z"
+    },
+    "resources\\views\\sales\\list.blade.php": {
+      "hash": "b2faa23758ed436cb8aa3f74d90556bd5bab8c21cff066ad1365bb7daf649ed5",
+      "lastModified": "2025-06-05T12:13:12.000Z",
+      "size": 6709,
+      "versionId": "600cd0b",
+      "encryptedFile": "390c483b76113d2f6a4d46b83e3220a4aa1a72c79e75e6409c9e817ee819c60c.enc",
+      "trackedSince": "2026-11-26T18:06:40.316Z"
+    },
+    "resources\\views\\welcome.blade.php": {
+      "hash": "2712f5909e694cf0676ace8a9b9da3e190293e7a6cb5995fde756491c8385521",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 82540,
+      "versionId": "e395a02",
+      "encryptedFile": "d4c16c36fb9090838bd9f235bb49bdaea789429c749fb9b7c9fb98ced373726c.enc",
+      "trackedSince": "2026-11-26T18:06:40.322Z"
+    },
+    "routes\\.htaccess": {
+      "hash": "5d8be30fc9325ce035492239f3dc858b20464768aff9062d600ba69a0cfec2b0",
+      "lastModified": "2026-02-12T08:13:12.000Z",
+      "size": 127,
+      "versionId": "4664417",
+      "encryptedFile": "9b01fd935fc298f7f72be30d2098ab5be1d17b382d85d5886a2bf5bed4ea3837.enc",
+      "trackedSince": "2026-11-26T18:06:40.329Z"
+    },
+    "routes\\console.php": {
+      "hash": "9adccc33e7dd400683e434774077c7fdb2f299c5712cedf16a43fdf56f2850fa",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 210,
+      "versionId": "6fb21ff",
+      "encryptedFile": "740a1f4edd1ba8bdf16b3bba6727248f00a5c437bfdaba9e77136c0a0beb722d.enc",
+      "trackedSince": "2026-11-26T18:06:40.334Z"
+    },
+    "routes\\web.php": {
+      "hash": "c237ef5c4c3c58ac4556fd1e5a1b8ebad396392ee70559b0058010bf64c5ba76",
+      "lastModified": "2025-06-06T11:06:32.000Z",
+      "size": 6009,
+      "versionId": "b6bcc48",
+      "encryptedFile": "85c4eec9ecf019dbc0fd919920d6d5469b064b1706a0cd1c27a8e1d3bda0961b.enc",
+      "trackedSince": "2026-11-26T18:06:40.339Z"
+    },
+    "storage\\app\\.gitignore": {
+      "hash": "993b9e3709d7b5189da331725d1169d79e561a509db2490b722b525073d2d976",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 33,
+      "versionId": "64e0743",
+      "encryptedFile": "e18e38a89911fff2c421263cf3e04863a75a40deec116978942f3c2b851d6d10.enc",
+      "trackedSince": "2026-11-26T18:06:40.346Z"
+    },
+    "storage\\app\\private\\.gitignore": {
+      "hash": "240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 14,
+      "versionId": "766b4db",
+      "encryptedFile": "6d2dda969d8020ed3fb54441ca9cb8f0ba8316f4725d9085a7218757590e3ea0.enc",
+      "trackedSince": "2026-11-26T18:06:40.349Z"
+    },
+    "storage\\app\\public\\.gitignore": {
+      "hash": "240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 14,
+      "versionId": "b21a9eb",
+      "encryptedFile": "66f2ef541021c572809e8b6a139097687b8245857d7d50c20ed5c64451a18874.enc",
+      "trackedSince": "2026-11-26T18:06:40.353Z"
+    },
+    "storage\\framework\\.gitignore": {
+      "hash": "2d452d65596636197757afa17df52331c84da7bb74ee0f3462fd5be4eb6afdc6",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 119,
+      "versionId": "0bb6b82",
+      "encryptedFile": "1b861ae8d2e445e1587808a44e8c01cc6e525f1950c6630b15efbccbd02f0dc5.enc",
+      "trackedSince": "2026-11-26T18:06:40.360Z"
+    },
+    "storage\\framework\\cache\\.gitignore": {
+      "hash": "32f79194633ddb34f013c6ee8819d112104ff822357adf308ec385b46a7f42f6",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 21,
+      "versionId": "493df2a",
+      "encryptedFile": "16b08382b949757b334c557d37f893ea429abdf7139ae214d00373bb79d84707.enc",
+      "trackedSince": "2026-11-26T18:06:40.364Z"
+    },
+    "storage\\framework\\cache\\data\\.gitignore": {
+      "hash": "240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 14,
+      "versionId": "29f59ac",
+      "encryptedFile": "6f137b4045cd94af69bfc17f46e5d860684ed5aba16a610c38d5e2f880b34b74.enc",
+      "trackedSince": "2026-11-26T18:06:40.368Z"
+    },
+    "storage\\framework\\sessions\\.gitignore": {
+      "hash": "240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 14,
+      "versionId": "a2a619f",
+      "encryptedFile": "e7e09805c99f8a166f19d239e6433deaa1c45befe43658148a6d6b6ede8fb939.enc",
+      "trackedSince": "2026-11-26T18:06:40.373Z"
+    },
+    "storage\\framework\\testing\\.gitignore": {
+      "hash": "240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 14,
+      "versionId": "363f342",
+      "encryptedFile": "f3b84671e9df2ed1bbb230e98f8b8e3b2db5f9fc43ddc29f975b51952934964b.enc",
+      "trackedSince": "2026-11-26T18:06:40.379Z"
+    },
+    "storage\\framework\\views\\.gitignore": {
+      "hash": "240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 14,
+      "versionId": "eb6ecb6",
+      "encryptedFile": "8f5f992e8f836d19ee8ffc5e087541ecfb99f7b23f813899510d8df28bbcfe7e.enc",
+      "trackedSince": "2026-11-26T18:06:40.383Z"
+    },
+    "storage\\logs\\.gitignore": {
+      "hash": "240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 14,
+      "versionId": "7c84334",
+      "encryptedFile": "c19082a38f0f6c99fe460047813aab9e51568ea37af615b25baa840a2b0ddddc.enc",
+      "trackedSince": "2026-11-26T18:06:40.388Z"
+    },
+    "tests\\.htaccess": {
+      "hash": "5d8be30fc9325ce035492239f3dc858b20464768aff9062d600ba69a0cfec2b0",
+      "lastModified": "2026-02-12T08:13:12.000Z",
+      "size": 127,
+      "versionId": "942a4f8",
+      "encryptedFile": "6e9dc25f5305a1e71a7db7738b2b89c1a2fb4702d55cb753b2a8b47eb88b140f.enc",
+      "trackedSince": "2026-11-26T18:06:40.394Z"
+    },
+    "tests\\Feature\\.htaccess": {
+      "hash": "5d8be30fc9325ce035492239f3dc858b20464768aff9062d600ba69a0cfec2b0",
+      "lastModified": "2026-02-12T08:13:12.000Z",
+      "size": 127,
+      "versionId": "ac6d775",
+      "encryptedFile": "4c1c81fd080ac55ead4847e8564b81d9f214139ca771f53348dda054208742aa.enc",
+      "trackedSince": "2026-11-26T18:06:40.398Z"
+    },
+    "tests\\Feature\\ExampleTest.php": {
+      "hash": "aaa4a192fb4aa96d4e81eda06a29968da3d9a73b71026b87a67297e66dd985b8",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 359,
+      "versionId": "a32aa28",
+      "encryptedFile": "fc5fcefaf7d9de67fcac54b1b6b33e7738de6fcd6529a08769eeefd22ba53b9d.enc",
+      "trackedSince": "2026-11-26T18:06:40.402Z"
+    },
+    "tests\\TestCase.php": {
+      "hash": "c7c209f5579c42647c1f7b2a79ac828e8b54ac62a98442045a6e94fa2c0d0ebc",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 142,
+      "versionId": "16f1142",
+      "encryptedFile": "cf4cc6cfea1003d22c447299103f35b8b8d1582d87d29f51fc7051c0d82dc7d2.enc",
+      "trackedSince": "2026-11-26T18:06:40.410Z"
+    },
+    "tests\\Unit\\.htaccess": {
+      "hash": "5d8be30fc9325ce035492239f3dc858b20464768aff9062d600ba69a0cfec2b0",
+      "lastModified": "2026-02-12T08:13:12.000Z",
+      "size": 127,
+      "versionId": "91baa18",
+      "encryptedFile": "21bad8bef7c475bfa2635ba88f615964c3bc9cc7d22892ffa99d80b8653f9a13.enc",
+      "trackedSince": "2026-11-26T18:06:40.416Z"
+    },
+    "tests\\Unit\\ExampleTest.php": {
+      "hash": "ffacae5c1a2a44c809420af5b3b404910da1b12167d58764dac6d10b8ba8cfaf",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 243,
+      "versionId": "5fc6bf2",
+      "encryptedFile": "84319100fc5b163629420b9772dff1fb5cbf40795c21e166cdd80fdfd834cb71.enc",
+      "trackedSince": "2026-11-26T18:06:40.421Z"
+    },
+    "vite.config.js": {
+      "hash": "1bd7f75ae1df969c819e63114e9be5f0e2a69e399d4dcab4373aa680314a93d9",
+      "lastModified": "2025-05-12T01:55:56.000Z",
+      "size": 331,
+      "versionId": "927b050",
+      "encryptedFile": "58e6f63d87181b1c6a8cb6e5f1691df04aa32854456efcd52ca71c8541375d26.enc",
+      "trackedSince": "2026-11-26T18:06:40.428Z"
+    }
+  }
+}

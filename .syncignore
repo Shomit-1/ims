@@ -1,0 +1,25 @@
+# .syncignore - Patterns for files to ignore during sync
+# https://docs.example.com/syncignore
+
+# Ignore entire folders
+vendor/
+storage/
+bootstrap/cache/
+public/
+.idea/
+.file-sync/
+.git/
+.vscode/
+
+# Ignore specific file types
+*.log
+*.zip
+
+# Ignore uploaded temp folders
+public/uploads/temp/
+
+# Include specific files (negation patterns)
+!.env
+!.mcp.json
+!.syncignore
+!.gitignore

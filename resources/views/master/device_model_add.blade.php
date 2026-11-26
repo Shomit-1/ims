@@ -1,0 +1,124 @@
+@extends('layouts.app')
+@section('content')
+<div class="page-body">
+   <!-- Container-fluid starts-->
+   <div class="container-fluid">
+      <!-- head_cap starts-->
+   		<div class="head_cap">
+         <div class="row">
+            <div class="col-md-6">
+               <h5 class="mb-0 f-18 head_caption"><img src="{{asset('images/icon/rate.png')}}"> New Item Master Details </h5>
+            </div>
+            <div class="col-md-6 text-end">
+               <a class="btn btn-info p-1 px-2" href="{{route('device_model.list')}}"><i class="fa fa-eye"></i> View All List</a>
+
+            </div>
+         </div>
+      </div>
+      <!-- head_cap ends-->
+      <form id="deviceModelAddForm" autocomplete="off">
+            @csrf
+      <div class="row">
+         <div class="col-sm-12 col-md-6 offset-md-3">
+            <!-- card starts-->
+            <div class="card">
+                <div class="card-header px-4 py-3">
+                    <h5>Add Item Description</h5>
+                </div>
+                <div class="card-body p-4 pb-0 pt-3">
+                    <div class="mb-3 row">
+                        <label class="col-form-label col-md-3">Category<b style="color:red;">*</b></label>
+                        <div class=" col-md-9 ">
+                            <select name="device_type_id" class="form-control" autofocus>
+                                <option value="">Select Category</option>
+                                @foreach($deviceTypes as $deviceType)
+                                    <option value="{{ $deviceType->id }}">{{ $deviceType->name }}</option>
+                                @endforeach
+                                @php
+                                    if($deviceTypes->isEmpty()) {
+                                        echo '<option value="">No Item Categories Available</option>';
+                                    }
+                                @endphp
+                            </select>
+                        </div>
+                    </div>
+                    <div class="mb-3 row">
+                        <label class="col-form-label col-md-3">Item Name<b style="color:red;">*</b></label>
+                        <div class=" col-md-9 ">
+                            <input type="text" class="form-control" name="model_name" placeholder="Enter Item Name" >
+                        </div>
+                    </div>
+                </div>
+                <div class="card-footer text-end py-3">
+                    <button class="btn btn-primary" type="submit">Submit</button>
+                    <a class="btn btn-light" href="{{route('device_model.list')}}">Cancel</a>
+                </div>
+            </div>
+            <!-- card end-->
+        </div>
+      </div>
+      </form>
+   </div>
+   <!-- Container-fluid Ends-->
+</div>
+@endsection
+@push('scripts')
+<script>
+    $(document).ready(function() {
+        // Toastr options
+        let toastrOption = {
+            showMethod: 'fadeIn',
+            positionClass: 'toast-top-center',
+            timeOut: 3000,
+        };
+        $('#deviceModelAddForm').on('submit', function(e) {
+            e.preventDefault();
+            toastr.clear();
+           $('span.error-text').remove();
+
+            // Proceed to AJAX submission
+            let formData = $(this).serialize();
+            $.ajax({
+                type: 'POST',
+                url: '{{ route("device_model.store") }}',
+                data: formData,
+                success: function (response) {
+                    toastr.success('New Item added successfully!', 'Success', toastrOption);
+                    setTimeout(function () {
+                        window.location.href = '{{ route("device_model.add") }}'; // Redirect to device_model list
+                    }, 1500);
+                    $('input[name="name"]').focus();
+                    $(this).find('input, textarea, select').val('');
+                },
+               error: function (xhr) {
+                    if (xhr.status === 422) {
+                        $('span.error-text').remove();
+                        $('.form-control').removeClass('is-invalid is-valid'); // Reset all borders
+
+                        let errors = xhr.responseJSON.errors;
+
+                        // Loop over all form fields
+                        $('#deviceModelAddForm .form-control').each(function () {
+                            let input = $(this);
+                            let name = input.attr('name');
+
+                            if (errors[name]) {
+                                // Has error → add is-invalid
+                                input.addClass('is-invalid');
+                                input.val('');
+                                let errorSpan = $('<span class="text-danger error-text"></span>').text(errors[name][0]);
+                                input.closest('div').append(errorSpan);
+                            } else {
+                                // No error → add is-valid
+                                input.addClass('is-valid');
+                            }
+                        });
+                    } else {
+                        toastr.error('An unexpected error occurred.', 'Error', toastrOption);
+                    }
+                }
+            });
+        });
+    });
+</script>
+@endpush
