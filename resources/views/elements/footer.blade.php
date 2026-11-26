@@ -427,7 +427,7 @@ span.low-upper-case .fa-check, span.one-number .fa-check,  span.one-special-char
    }
 </script>
 <!--password strength Script end-->
-<!--change pass end-->
+<!--change pass end  -->
 <!-- footer start-->
 <footer class="footer">
    <div class="container-fluid">
